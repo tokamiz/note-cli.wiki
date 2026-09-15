@@ -1,4 +1,4 @@
-# Willkommen im Note-cli wiki
+# Willkommen im Note-cli Wiki!
 
 Um den Notizinhalt zu aktualisieren, können die folgenden Befehle in der Konsole ausgeführt werden:
 - bash note add <text> – Speichert die Notiz unter .notes/db/<hash>
